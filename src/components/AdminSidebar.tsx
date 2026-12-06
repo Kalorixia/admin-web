@@ -5,6 +5,7 @@ import {
   BookOpen,
   Stethoscope,
   Crown,
+  Wheat,
   // KAL-151-01: oculto, fuera del alcance (datos de prueba). No borrar.
   // ScrollText,
   // ShieldCheck,
@@ -38,6 +39,7 @@ const items = [
   { title: "Usuarios", url: "/usuarios", icon: Users },
   { title: "Nutricionistas", url: "/nutricionistas", icon: Stethoscope },
   { title: "Recetas", url: "/recetas", icon: BookOpen },
+  { title: "Grupos de alimentos", url: "/grupos-alimentos", icon: Wheat },
   { title: "Suscripciones", url: "/suscripciones", icon: Crown },
   // KAL-152-02: oculto, los planes entran por migración (sin ABM ni precios). No borrar.
   // { title: "Planes de Suscripción", url: "/planes", icon: Crown },
